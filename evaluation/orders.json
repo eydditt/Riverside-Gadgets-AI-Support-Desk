@@ -1,0 +1,57 @@
+[
+  {
+    "order_id": "RG-1001",
+    "customer_name": "Test Customer 1",
+    "customer_email": "customer1@example.test",
+    "item": "Keyboard",
+    "amount_rm": 79,
+    "status": "delivered",
+    "ordered_days_ago": 10,
+    "delivered_days_ago": 3,
+    "tracking": null
+  },
+  {
+    "order_id": "RG-1002",
+    "customer_name": "Test Customer 2",
+    "customer_email": "customer2@example.test",
+    "item": "27-inch Monitor",
+    "amount_rm": 749,
+    "status": "delivered",
+    "ordered_days_ago": 10,
+    "delivered_days_ago": 3,
+    "tracking": null
+  },
+  {
+    "order_id": "RG-1003",
+    "customer_name": "Test Customer 3",
+    "customer_email": "customer3@example.test",
+    "item": "Mouse",
+    "amount_rm": 59,
+    "status": "shipped",
+    "ordered_days_ago": 10,
+    "delivered_days_ago": null,
+    "tracking": "MYPOST-55821"
+  },
+  {
+    "order_id": "RG-1004",
+    "customer_name": "Test Customer 4",
+    "customer_email": "customer4@example.test",
+    "item": "Webcam",
+    "amount_rm": 89,
+    "status": "delivered",
+    "ordered_days_ago": 10,
+    "delivered_days_ago": 7,
+    "tracking": null
+  },
+  {
+    "order_id": "RG-1005",
+    "customer_name": "Test Customer 5",
+    "customer_email": "customer5@example.test",
+    "item": "USB Cable",
+    "amount_rm": 19,
+    "status": "delivered",
+    "ordered_days_ago": 10,
+    "delivered_days_ago": 5,
+    "tracking": null
+  }
+]
